@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge AI",
+  "description": "Learn Smart. Code Better. Build Skills. Crack Interviews. An AI-powered learning, programming, real-time analytics, and career development platform across 15 skill domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

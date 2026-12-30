@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sf-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="55%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="sf-shine" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#080B14" />
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="url(#sf-bg)" stroke-width="2.5" />
+  <!-- Geometric forge spark + angled chevron representing SkillForge AI -->
+  <path d="M18 42L28.5 18H36.5L26 42H18Z" fill="url(#sf-shine)" />
+  <path d="M31.5 34L44.5 22L48 25.5L35 37.5L48 46H40L29.5 38.5L31.5 34Z" fill="#06B6D4" />
+  <circle cx="43.5" cy="17" r="3" fill="#8B5CF6" />
+</svg>
